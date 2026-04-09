@@ -1,0 +1,5 @@
+{
+  "name": "Payroll Master - 급여 자동 계산기",
+  "description": "엑셀 업로드로 간편하게 급여, 4대 보험, 소득세를 자동 계산하고 결과물을 다시 엑셀로 저장하는 사내용 급여 관리 도구입니다.",
+  "requestFramePermissions": []
+}
